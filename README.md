@@ -1,4 +1,4 @@
-# SmartVirtualLab 🔬✨
+# Smart Virtual Lab 🔬✨
 
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Flask](https://img.shields.io/badge/Flask-3.0.3-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
@@ -81,7 +81,6 @@ Virtual Lab/
 ├── config.py                   # Environment setup (Secret keys, Mongo URI, Gemini model settings)
 ├── extensions.py               # Database connections (PyMongo instance initialization)
 ├── requirements.txt            # Python environment packages and dependencies
-├── C644 changes demo.mp4       # UI demonstration video
 ├── Demo.mp4                    # Complete project walkthrough video
 ├── routes/                     # Blueprint controllers (Endpoints & Request handling)
 │   ├── auth.py                 # Sign-up, login, logout, and role validation
@@ -129,8 +128,8 @@ It generates a detailed JSON report containing:
 
 1.  **Clone the Repository**:
     ```bash
-    git clone https://github.com/your-username/SmartVirtualLab.git
-    cd SmartVirtualLab
+    git clone https://github.com/Tanishthar/Virtual-Lab.git
+    cd Virtual-Lab
     ```
 
 2.  **Create and Activate a Virtual Environment**:
@@ -167,8 +166,5 @@ It generates a detailed JSON report containing:
     Open your browser and navigate to: **`http://127.0.0.1:5000`**
 
 ---
-
-## 📄 License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 🔬 *SmartVirtualLab — Your semester labs, done smarter.*

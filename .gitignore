@@ -1,4 +1,4 @@
-config.py
+config_prod.py
 .env
 
 Demo.mp4
